@@ -1,0 +1,9 @@
+{
+  "brand": "CCS",
+  "date": "2026-11-29",
+  "error": "HealthError: Unrecognized empty community page: The Village at Landmark",
+  "run_id": "20261129T204652719224Z",
+  "source_version": 6,
+  "started_at": "2026-11-29T20:46:52.719224+00:00",
+  "status": "failed"
+}
