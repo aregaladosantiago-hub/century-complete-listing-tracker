@@ -1316,6 +1316,15 @@
       "removal_asp": "",
       "removed": "",
       "scrape_status": "failed"
+    },
+    {
+      "active": "",
+      "added": "",
+      "date": "2026-11-30",
+      "net_change": "",
+      "removal_asp": "",
+      "removed": "",
+      "scrape_status": "failed"
     }
   ],
   "events": [
@@ -713029,6 +713038,17 @@
       "removed": 107,
       "status": "closed_incomplete",
       "week": "Week 6"
+    },
+    {
+      "active": "",
+      "added": "",
+      "net_change": "",
+      "period_end": "2026-11-29",
+      "period_start": "2026-11-23",
+      "removal_asp": "",
+      "removed": "",
+      "status": "closed_incomplete",
+      "week": "Week 7"
     }
   ]
 }
