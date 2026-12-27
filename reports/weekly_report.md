@@ -1,6 +1,6 @@
 # Century Complete Listing Flow Tracker
 
-Last successful observation: 2026-12-26. Report as of 2026-12-26.
+Last successful observation: 2026-12-27. Report as of 2026-12-27.
 
 | Week | Period | Active | Added | Removed | Net Change | Removal ASP |
 |---|---|---:|---:|---:|---:|---:|
@@ -16,6 +16,7 @@ Last successful observation: 2026-12-26. Report as of 2026-12-26.
 | Week 10 | 2026-12-06 to 2026-12-12 | 670 | 55 | 78 | -23 | $272,219.49 |
 | Week 11 | 2026-12-13 to 2026-12-19 | 722 | 150 | 98 | 52 | $271,276.00 |
 | Week 12 | 2026-12-20 to 2026-12-26 | 760 | 84 | 46 | 38 | $270,238.48 |
+| Week 13 | 2026-12-27 to 2027-01-02 | 755 | 0 | 5 | -5 | $244,888.00 |
 
 The final row is the current fixed week. Blank movement means no comparable observation. See CSV status for incomplete closed periods.
 Active includes homes awaiting a second successful absence confirmation. Removed homes are an order proxy; Removal ASP is an advertised-price proxy.
