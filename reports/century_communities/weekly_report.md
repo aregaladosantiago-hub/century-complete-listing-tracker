@@ -1,6 +1,6 @@
 # Century Communities Listing Flow Tracker
 
-Last successful observation: 2026-11-18. Report as of 2026-12-27.
+Last successful observation: 2026-11-18. Report as of 2026-12-28.
 
 | Week | Period | Active | Added | Removed | Net Change | Removal ASP |
 |---|---|---:|---:|---:|---:|---:|
@@ -15,6 +15,7 @@ Last successful observation: 2026-11-18. Report as of 2026-12-27.
 | Week 9 | 2026-12-07 to 2026-12-13 | — | — | — | — | — |
 | Week 10 | 2026-12-14 to 2026-12-20 | — | — | — | — | — |
 | Week 11 | 2026-12-21 to 2026-12-27 | — | — | — | — | — |
+| Week 12 | 2026-12-28 to 2027-01-03 | — | — | — | — | — |
 
 The final row is the current fixed week. Blank movement means no comparable observation. See CSV status for incomplete closed periods.
 Active includes homes awaiting a second successful absence confirmation. Removed homes are an order proxy; Removal ASP is an advertised-price proxy.
